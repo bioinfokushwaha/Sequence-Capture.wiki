@@ -1,4 +1,4 @@
-#Project II: Functional diver* * * sity of carbon cycling microbes in soil through Metagenomics <br>
+# Project: Functional diversity of carbon cycling microbes in soil through Metagenomics <br>
 
 *  design of probes, in total 120476 probes targeting extracellular enzymes in C-cycle <br>
 *  we have 90 samples/metagenomes <br>
